@@ -7,7 +7,7 @@
 
 ## Introduction
 
-LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2, available for Windows desktop and Android. It lets you create, import, and run EasyTier configurations through a graphical interface, and view network status and traffic trends in real time.
+LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2, available as a Windows desktop app, an Android client, and a browser-based manager for Linux / fnOS. It lets you create, import, and run EasyTier configurations through a graphical interface, and view network status and traffic trends in real time.
 
 - Project: [github.com/BeafJerky/LightTier](https://github.com/BeafJerky/LightTier)
 - Download: [GitHub Releases](https://github.com/BeafJerky/LightTier/releases)
@@ -23,9 +23,11 @@ LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2, available for
   - Real-time monitoring: node and peer details, NAT type, and upload / download / latency trend charts
   - Kernel management: built-in compatible version list, on-demand EasyTier kernel download, and automatic mirror speed testing
   - Web configuration: connect to a remote config-server for centralized configuration distribution
-  - Service management: install configurations as Windows services for auto-start (nssm or official CLI)
+  - Web manager: the same interface served in a browser on Linux / fnOS
+  - Service management: install configurations as Windows services for auto-start (official CLI or nssm), with diagnostics, one-click repair, and migration
   - Exit node routing: automatically applies system routes when enabled, and cleans them up when stopped
-  - Themes and languages: Cream / Dark / external themes, Simplified Chinese and English
+  - Status island: a persistent capsule in the bottom-right corner summarizing running instances, errors, connection quality, and updates
+  - Themes and languages: Cream / Dark plus 13 presets and imported themes; Simplified Chinese and English
   - More: system tray, auto-run on startup, lock-screen password, log cleanup, update check
 
 ## Interface Design
@@ -33,7 +35,7 @@ LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2, available for
 LightTier is designed to feel light, restrained, and customizable, so it stays comfortable during long monitoring sessions:
 
   - Light visual style: low-saturation cream background, soft rounded corners, and subtle shadows, with information grouped into cards
-  - Theme system: built-in Cream and Dark themes plus external themes; switched at runtime via CSS variables and persisted across restarts
+  - Theme system: built-in Cream and Dark themes plus 13 presets across default, stylistic, and color groups, and imported themes; switched at runtime via CSS variables and persisted
   - Responsive layout: sidebar and card grid on desktop, a single column with a bottom tab bar on phones, and a two-column layout in landscape (master-detail configuration, side-by-side charts)
   - Bilingual UI: switch between Simplified Chinese and English
   - Restrained motion: short easing for transitions and popovers without interrupting the current task
@@ -41,9 +43,11 @@ LightTier is designed to feel light, restrained, and customizable, so it stays c
 ## Platforms
 
 - Windows 10 / 11 (x64), with NSIS and MSI installers; administrator privileges are required at runtime
-- Android 7.0+ (arm64)
+- Android 7.0+ (arm64 / x86_64)
+- fnOS (Feiniu NAS, x86_64): install the fpk from App Center
+- Linux: deploy lighttier-agent with Docker
 
-Planned for the future: Linux, fnOS (Feiniu NAS), HarmonyOS, and macOS. No installers are available for these platforms yet; support will follow.
+On fnOS and Linux the same interface is served in a browser, covering configurations, start/stop, monitoring, logs, themes, and kernel installation; route rewriting, service hosting, the tray, and auto-update are not available. HarmonyOS and macOS are not supported yet.
 
 ## Quick Start
 
