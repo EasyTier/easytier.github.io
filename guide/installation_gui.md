@@ -112,3 +112,15 @@ LightTier 是一款基于 EasyTier 内核、使用 Vue 3 + Tauri 2 构建的可�
   - 一键启停，实时查看节点、Peer、流量与延迟趋势
   - 按需下载与管理 EasyTier 内核版本
   - 轻盈化界面：奶油 / 暗色内置主题 + 外部主题，中英双语，桌面与横竖屏自适应布局
+
+---
+
+### [Yukari 跨平台组网应用 (Windows / Linux / Android)](/guide/gui/yukari)
+
+Yukari 是一款基于 EasyTier 内核、使用 Flutter 开发的跨平台一键组网工具，旨在以更易用的方式提供 EasyTier 所支持的完整组网功能。
+
+  - 支持 Windows、Linux 与 Android，适配桌面端与移动端布局
+  - 支持系统服务模式，关闭界面后网络仍在后台运行（Android 支持 KernelSU / Magisk 模块）
+  - 完整兼容 EasyTier 节点与配置，图形化支持魔法 DNS、子网转发、出口节点等进阶功能
+  - 支持配置文件导出与二维码扫码分享网络或共享节点
+  - 提供可选的命令行工具、MCP 与 skills，支持交由 AI Agent 协助组网

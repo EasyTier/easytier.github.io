@@ -112,3 +112,16 @@ LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2, available for
 - One-click start/stop with real-time node, peer, traffic, and latency monitoring
 - On-demand EasyTier kernel download and version management
 - Lightweight interface with Cream / Dark built-in themes, external themes, a bilingual UI, and layouts that adapt to desktop, portrait, and landscape
+
+---
+
+### [Yukari (Windows / Linux / Android)](/en/guide/gui/yukari)
+
+Yukari is a cross-platform decentralized networking app built with Flutter on top of EasyTier. It keeps EasyTier's full functionality and compatibility while making setup and management easier.
+
+- Supports Windows, Linux, and Android, with layouts adapted for desktop and mobile
+- Runs as a background system service so networks stay active after closing the app (via KernelSU / Magisk on Android)
+- Compatible with existing EasyTier nodes and configs, with UI support for Magic DNS, subnet forwarding, exit nodes, and more
+- Share networks or shared nodes via config files or QR codes
+- Optional CLI, MCP server, and skills for AI-assisted network setup
+

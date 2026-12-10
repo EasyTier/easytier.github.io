@@ -63,6 +63,7 @@ export const cn = defineConfig({
           { text: 'QtEasyTier 组网工具', link: '/guide/gui/qteasytier' },
           { text: 'MCTier 多功能快速组网', link: '/guide/gui/mctier' },
           { text: 'LightTier 组网管理器', link: '/guide/gui/lighttier' },
+          { text: 'Yukari 跨平台组网应用', link: '/guide/gui/yukari' },
         ],
       },
       {
