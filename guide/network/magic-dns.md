@@ -19,7 +19,7 @@ ping node-a.et.net
 ## 在 Linux 上手动配置魔法 DNS
 
 ::: tip 注意
-魔法 DNS 目前仅支持在 Windows 和 MacOS 上自动配置系统 DNS，Linux 上需要手动配置 DNS 服务器为 `100.100.100.101` 才可正常使用。
+魔法 DNS 目前仅支持在 Windows 和 MacOS 上自动配置系统 DNS，Linux 上 Easytier 版本低于 2.7.2 的设备需要手动配置 DNS 服务器为 `100.100.100.101` 才可正常使用。
 :::
 
 以下教程将添加 systemd-networkd 配置文件以配置魔法 DNS。
