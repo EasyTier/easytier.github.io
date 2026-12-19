@@ -112,3 +112,13 @@ LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2: a Windows des
 - One-click start/stop with real-time node, peer, traffic, and latency monitoring
 - On-demand EasyTier kernel download and version management
 - Lightweight interface with Cream / Dark and 13 themes, a bilingual UI, and layouts that adapt to desktop, portrait, and landscape
+
+---
+
+### [Xrose (Windows / macOS / Linux)](https://github.com/zuoxinyu/xrose)
+
+Xrose is a cross-platform desktop client built with Rust and GPUI Kit. It includes EasyTier and Tailscale mesh backends alongside proxy, node health scoring, and link diagnostics.
+
+- Runs EasyTier and Tailscale side by side while automatically resolving route and DNS conflicts between them
+- Supports port forwarding, file transfer, config sharing between devices, and remote exit node access
+- Available for Windows, macOS, and Linux
