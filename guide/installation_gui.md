@@ -112,3 +112,13 @@ LightTier 是一款基于 EasyTier 内核、使用 Vue 3 + Tauri 2 构建的可�
   - 一键启停，实时查看节点、Peer、流量与延迟趋势
   - 按需下载与管理 EasyTier 内核版本
   - 轻盈化界面：奶油 / 暗色 + 13 款主题，中英双语，桌面与横竖屏自适应布局
+
+---
+
+### [Xrose (Windows / macOS / Linux)](https://github.com/zuoxinyu/xrose)
+
+Xrose 是一个基于 Rust 与 GPUI Kit 构建的跨平台桌面客户端，内置 EasyTier 与 Tailscale 组网后端，同时提供代理、节点健康评分与链路诊断等功能。
+
+  - 支持 EasyTier 与 Tailscale 同时在线，并自动处理两者之间的路由与 DNS 冲突
+  - 支持端口转发、文件互传、设备间配置共享与远端出口访问
+  - 提供 Windows、macOS 与 Linux 平台安装包
