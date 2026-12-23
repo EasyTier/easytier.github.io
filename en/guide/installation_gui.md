@@ -112,3 +112,15 @@ LightTier is a visual EasyTier manager built with Vue 3 + Tauri 2: a Windows des
 - One-click start/stop with real-time node, peer, traffic, and latency monitoring
 - On-demand EasyTier kernel download and version management
 - Lightweight interface with Cream / Dark and 13 themes, a bilingual UI, and layouts that adapt to desktop, portrait, and landscape
+
+---
+
+### [Linc](https://github.com/liyang8246/linc)
+
+Linc is a simple, lightweight desktop client built on the EasyTier core and the CPUI framework, tailored for desktop use and trimmed down to what is actually needed.
+
+- 6 MB installer, 10 MB memory
+- A clean, modern native-rendered interface
+- System tray support
+- Project: [liyang8246/linc](https://github.com/liyang8246/linc)
+

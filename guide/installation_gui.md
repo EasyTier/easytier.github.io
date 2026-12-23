@@ -112,3 +112,15 @@ LightTier 是一款基于 EasyTier 内核、使用 Vue 3 + Tauri 2 构建的可�
   - 一键启停，实时查看节点、Peer、流量与延迟趋势
   - 按需下载与管理 EasyTier 内核版本
   - 轻盈化界面：奶油 / 暗色 + 13 款主题，中英双语，桌面与横竖屏自适应布局
+
+---
+
+### [Linc](https://github.com/liyang8246/linc)
+
+Linc 是一个基于 EasyTier 内核与 CPUI 框架的简洁轻量桌面客户端; 专为桌面客户端场景适配, 精简了大量不必要的功能.
+
+- 安装包仅 6MB, 内存仅 10MB
+- 美观现代的原生渲染界面
+- 托盘支持
+- 项目地址 [liyang8246/linc](https://github.com/liyang8246/linc)
+
